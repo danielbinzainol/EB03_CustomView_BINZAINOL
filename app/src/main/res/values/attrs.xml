@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CircularSliderView">
+        <attr name="trackWidth" format="dimension" />
+        <attr name="diskColor1" format="color" />
+        <attr name="diskColor2" format="color" />
+        <attr name="diskColor3" format="color" />
+    </declare-styleable>
+</resources>
